@@ -1,0 +1,41 @@
+## BLUF (Bottom Line Up Front)
+OMB is directing all CFO Act agencies to immediately stand up AI governance infrastructure — including designated Chief AI Officers, mandatory impact assessments, and new procurement standards — with the first major deadline arriving in 60 days. Estimated government-wide implementation cost is $340 million over three years.
+
+---
+
+## Key Findings
+
+- **Chief AI Officers required within 60 days:** Each CFO Act agency must designate an SES-level CAIO accountable for AI governance, system inventory, and quarterly OMB reporting.
+- **AI Impact Assessments (AIIAs) are mandatory:** Agencies must submit AIIAs for all currently qualifying AI systems to OMB within 90 days, and must complete assessments prior to deployment for any new systems. AIIAs must address data quality, bias, transparency, security, and incident response plans.
+- **Procurement reform is in motion:** The FAR Council, OMB, and OSTP have 180 days to propose FAR amendments requiring vendor disclosure of model architecture, training data, known limitations, and audit access to decision logs.
+- **Workforce investment is required:** Agencies must dedicate a minimum of 2% of annual IT training budgets to AI literacy; OPM must publish AI competency frameworks within 120 days.
+- **Scope is broad but not universal:** Requirements apply to CFO Act agencies; independent regulatory agencies are encouraged but not obligated to comply.
+
+---
+
+## Implications
+Agencies with limited AI governance infrastructure face the most immediate operational pressure, as the 60-day CAIO designation deadline leaves little runway for deliberation on placement, authority, or resourcing. The AIIA requirement for *existing* qualifying systems creates a retroactive compliance burden that may surface previously unexamined risk exposure in deployed systems. OMB's acknowledgment that funding gaps will not be addressed until FY2028 budget formulation signals that near-term implementation must largely be absorbed within current appropriations.
+
+---
+
+## Recommended Actions
+
+| Action | Deadline | Responsible Party |
+|---|---|---|
+| Designate SES-level Chief AI Officer | Day 60 (May 27, 2026) | Agency Heads |
+| Submit AIIAs for existing qualifying systems | Day 90 (June 26, 2026) | Agency CAIOs → OMB |
+| OPM publishes AI competency frameworks | Day 120 (July 26, 2026) | OPM |
+| FAR Council proposes procurement rule amendments | Day 180 (September 24, 2026) | FAR Council / OMB / OSTP |
+| First Federal AI Maturity Report published | FY2027 Q1 | CIO Council AI Working Group |
+
+**Immediate priority:** Agency leadership should begin CAIO candidate identification now and initiate an internal inventory of AI systems that may qualify under Section II criteria to support AIIA preparation.
+
+> ⚠️ **Flag — Ambiguity:** The memorandum does not define thresholds for what constitutes a "material" effect on rights or opportunities (Section II(b)), which may lead to inconsistent scoping of AIIA requirements across agencies. Clarification from OFCIO is advisable before inventory finalization.
+
+---
+
+## Source Details
+- **Document Title:** Advancing the Responsible Acquisition and Use of Artificial Intelligence in the Federal Government
+- **Issuing Organization:** Executive Office of the President, Office of Management and Budget
+- **Date:** March 28, 2026
+- **Document Type:** OMB Memorandum for Heads of Executive Departments and Agencies

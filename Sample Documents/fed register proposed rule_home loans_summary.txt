@@ -1,0 +1,38 @@
+## BLUF (Bottom Line Up Front)
+USDA's Rural Housing Service proposes to exclude real estate commission fees from the 6% seller concession cap under the Single Family Housing Guaranteed Loan Program (SFHGLP), aligning the program with FHA, VA, Fannie Mae, and Freddie Mac. This change would preserve seller contribution capacity for rural, low- and moderate-income homebuyers facing new buyer-side agent commission costs stemming from the NAR settlement.
+
+---
+
+## Key Findings
+
+- **Regulatory gap created by NAR settlement:** The Burnett/Moehrl antitrust settlement against the National Association of Realtors has shifted buyer-side real estate commission responsibilities, potentially making those fees a negotiated item in purchase contracts. Under current SFHGLP rules, if the seller pays this fee, it counts against the 6% concession cap — squeezing out funds available for closing costs and other buyer needs.
+- **Proposed regulatory change:** RHS proposes to amend 7 CFR § 3555.102(h) to explicitly exclude real estate commission fees from the 6% interested party concession calculation, provided fees are reasonable and customary.
+- **Alignment with peer programs:** FHA (per FHA Info Bulletin 2024–12), VA, Fannie Mae, and Freddie Mac already exclude reasonable and customary real estate commission fees from their concession cap calculations. This proposed rule closes the SFHGLP gap.
+- **Borrower benefit:** Exclusion would free up the full 6% cap for closing costs, repairs, and escrow — improving affordability for rural low- and moderate-income buyers and potentially expanding the pool of eligible SFHGLP applicants.
+- **Regulatory classification:** Designated a non-significant rule under Executive Order 12866; not subject to OMB review. No new paperwork burdens, no unfunded mandates, and no adverse civil rights impacts identified.
+
+---
+
+## Implications
+This is a targeted, low-friction regulatory fix that responds to a concrete market disruption. Failure to finalize this rule would leave SFHGLP borrowers at a competitive disadvantage relative to FHA, VA, and GSE borrowers navigating the post-NAR settlement environment. Approved lenders and rural housing advocates should be aware that the change, once finalized, will affect how purchase contracts are structured for SFHGLP transactions.
+
+---
+
+## Recommended Actions
+
+| Action | Responsible Party | Deadline |
+|---|---|---|
+| Submit public comments via regulations.gov (Docket No. RHS–25–SFH–0003) | Lenders, housing advocates, state agencies, tribal governments | **June 22, 2026** |
+| Assess operational impact on loan underwriting and contract review processes | SFHGLP-approved lenders | Prior to final rule |
+| Contact program POC with technical questions | Laurie Mohr, RD Finance & Loan Analyst — (314) 679–6917 / laurie.mohr@usda.gov | Ongoing |
+
+*Note: The document does not specify a target effective date for the final rule. Leadership should monitor for the final rule publication if operational planning requires advance notice.*
+
+---
+
+## Source Details
+- **Document Title:** Single Family Housing Guaranteed Loan Program — Limited Party Concessions
+- **Issuing Organization:** Rural Housing Service, U.S. Department of Agriculture (USDA)
+- **Date:** April 20, 2026 (Federal Register Vol. 91, No. 75)
+- **Document Type:** Proposed Rule
+- **Docket / RIN:** RHS–25–SFH–0003 / RIN 0575–AD47

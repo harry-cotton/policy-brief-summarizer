@@ -1,0 +1,31 @@
+## BLUF (Bottom Line Up Front)
+Guam's Customs and Quarantine Agency (CQA) faces significant operational deficiencies — including a paper-based records system, broken x-ray equipment, and chronic funding shortfalls — and each of the three alternative customs models GAO evaluated carries meaningful tradeoffs in legal complexity, security risk, and economic impact.
+
+---
+
+## Key Findings
+
+- **CQA is operationally impaired.** For at least three years, CQA has had only one functioning x-ray machine (of four), forcing time-consuming manual cargo inspections. The agency relies entirely on paper records — in over 5,000 cardboard boxes with no digital backup — compromising data reliability and revenue collection. In FY2023, expenditures exceeded revenue by $17.6 million (237%). Funding to implement an automated customs system (ASYCUDA) was received in August 2025; implementation is ongoing as of December 2025.
+
+- **The federalized model (CBP administers, U.S. tariffs apply) would raise consumer prices and require federal law changes.** GAO's economic modeling estimates an average effective tariff of ~1.6% on foreign imports under the Harmonized Tariff Schedule of the United States (HTSUS), compared to Guam's current effective rate of ~0.03%. Tariffs on jewelry, vehicles, and construction materials would increase prices and reduce import volumes from foreign sources. Federal law would need to be amended to add Guam to the U.S. customs territory. A critical security concern: CBP would lose jurisdiction to inspect cargo arriving from the U.S. customs territory — the source of most illicit drugs entering Guam, per CQA seizure data.
+
+- **The hybrid model (CBP administers, Guam sets its own tariffs) involves significant uncertainties.** Under an arrangement similar to the U.S. Virgin Islands model, CBP would require full cost reimbursement from Guam (no federal appropriations fallback). Key terms — including which automated system to use, jurisdiction over domestic cargo, and staffing — would depend on a negotiated agreement. A hybrid model could benefit Guam's emerging export sector by enabling CBP inspections that qualify goods for duty-free entry to the U.S. customs territory.
+
+- **Retaining the current model with higher fees would boost CQA revenue but reduce tourism.** GAO's econometric analysis finds a 1% increase in travel costs is associated with a 0.9% decrease in visitor arrivals on average. Raising the passenger inspection fee from $8.29 to $20 would generate an estimated $8.3 million in additional CQA revenue but reduce visitor arrivals by ~15,000 and visitor spending by ~$22.7 million annually. The fee has not changed since 2013 and has lost 25% of its real value to inflation.
+
+- **Over half of CQA staff may not qualify for CBP employment.** Per CQA staffing data from February 2025, more than half of CQA employees exceed the maximum hiring age for CBP customs officers, raising significant workforce transition risks under either the federalized or hybrid model.
+
+---
+
+## Implications
+
+Any change to Guam's customs model requires weighing security, economic, legal, and workforce tradeoffs with no clearly dominant option. Federalization would bring CBP technology and enforcement capacity but would increase consumer prices on an island that cannot substitute locally produced goods, and it would create a critical gap in domestic cargo inspection that CQA currently fills. Maintaining the status quo with higher fees protects Guam's duty-free port advantage and avoids federal law changes but perpetuates CQA's structural underfunding and does so at a measurable cost to the tourism sector that underpins the territory's economy. Congressional requesters should be aware that the Office of the Governor of Guam and CQA both disputed aspects of GAO's scope and methodology, particularly regarding the fee increase findings and the omission of a CQA autonomy model — a disagreement GAO addressed but did not concede.
+
+---
+
+## Recommended Actions
+
+| Action | Responsible Party | Timing/Deadline |
+|---|---|---|
+| Monitor ASYCUDA implementation (phase 2); verify deployment milestones | Congress / Interior's Office of Insular Affairs | Ongoing; funding received August 2025, implementation in progress as of December 2025 |
+| Assess whether new x-ray equipment procurement is completed | House Homeland Security Committee | Airport unit deployment targeted May 2026; seaport han

@@ -1,0 +1,125 @@
+EXECUTIVE OFFICE OF THE PRESIDENT
+OFFICE OF MANAGEMENT AND BUDGET
+WASHINGTON, D.C. 20503
+
+MEMORANDUM FOR THE HEADS OF EXECUTIVE DEPARTMENTS AND AGENCIES
+
+FROM: Shalanda D. Young, Director
+
+SUBJECT: Advancing the Responsible Acquisition and Use of Artificial Intelligence 
+in the Federal Government
+
+DATE: March 28, 2026
+
+I. PURPOSE
+
+This memorandum establishes new requirements for Federal agencies regarding the 
+acquisition, deployment, and oversight of artificial intelligence (AI) systems used 
+in government operations. It supplements existing guidance under Executive Order 14110 
+and builds upon the AI Risk Management Framework (AI RMF) developed by the National 
+Institute of Standards and Technology (NIST).
+
+The Federal Government spends approximately $100 billion annually on information 
+technology. As AI capabilities expand rapidly, agencies must ensure that procurement 
+processes, security requirements, and governance structures keep pace with technological 
+change while safeguarding civil rights, civil liberties, and public trust.
+
+II. SCOPE AND APPLICABILITY
+
+This memorandum applies to all executive departments and agencies (hereinafter 
+"agencies") subject to the Chief Financial Officers Act of 1990. Independent regulatory 
+agencies are encouraged, but not required, to adopt the policies outlined herein.
+
+The requirements in this memorandum apply to AI systems that are:
+(a) Developed or acquired by agencies after the effective date of this memorandum;
+(b) Used in decision-making processes that materially affect the rights, opportunities, 
+    or access to critical resources or services for members of the public;
+(c) Deployed in environments where the AI system's outputs directly inform or replace 
+    human judgment in consequential determinations.
+
+III. KEY REQUIREMENTS
+
+A. AI Impact Assessments
+
+Agencies shall complete an AI Impact Assessment (AIIA) for each AI system meeting the 
+criteria in Section II before deployment. The AIIA must address:
+
+1. The purpose and intended use of the AI system;
+2. The data sources used for training and operation, including an evaluation of data 
+   quality, representativeness, and potential biases;
+3. The expected beneficiaries and any populations that may be disproportionately 
+   affected by the system's outputs;
+4. Measures taken to ensure transparency, explainability, and contestability of 
+   AI-driven decisions;
+5. Security controls consistent with NIST SP 800-53 and the AI RMF;
+6. Plans for ongoing monitoring, evaluation, and incident response.
+
+Agencies must submit completed AIIAs to OMB within 90 days of the effective date of 
+this memorandum for existing qualifying systems, and prior to deployment for new systems.
+
+B. Procurement Standards
+
+The Federal Acquisition Regulatory (FAR) Council, in coordination with OMB and the 
+Office of Science and Technology Policy (OSTP), shall propose amendments to the FAR 
+within 180 days to:
+
+1. Require vendors providing AI systems to the Federal Government to disclose model 
+   architecture, training data sources, known limitations, and evaluation results;
+2. Establish minimum testing and evaluation requirements for AI systems prior to 
+   acceptance by the acquiring agency;
+3. Include provisions for ongoing vendor obligations related to model updates, 
+   security patches, and performance monitoring;
+4. Mandate that contracts for AI services include clauses permitting agency access 
+   to model outputs and decision logs for audit purposes.
+
+C. Chief AI Officers
+
+Each agency subject to this memorandum shall designate a Chief AI Officer (CAIO) at the 
+Senior Executive Service (SES) level or equivalent within 60 days. The CAIO shall:
+
+1. Serve as the agency's primary point of accountability for AI governance;
+2. Maintain an inventory of all AI systems deployed within the agency;
+3. Coordinate with the agency's Chief Information Officer, Chief Data Officer, 
+   and Senior Agency Official for Privacy on AI-related matters;
+4. Submit quarterly reports to OMB on AI deployment status, incidents, and compliance.
+
+D. Workforce Development
+
+Agencies shall allocate no less than 2 percent of their annual IT training budgets to 
+AI literacy and skills development for the existing Federal workforce. The Office of 
+Personnel Management (OPM) shall develop standardized AI competency frameworks for 
+relevant General Schedule (GS) occupational series within 120 days.
+
+IV. INTERAGENCY COORDINATION
+
+The Federal Chief Information Officers Council (CIO Council) shall establish an 
+AI Governance Working Group to:
+
+1. Share best practices for AI procurement and deployment across agencies;
+2. Develop common evaluation criteria and testing protocols;
+3. Coordinate with the AI Safety Institute at NIST on emerging risks;
+4. Publish an annual Federal AI Maturity Report beginning in fiscal year 2027.
+
+V. TIMELINE AND MILESTONES
+
+- Day 60: Agencies designate Chief AI Officers
+- Day 90: Existing AI Impact Assessments submitted to OMB
+- Day 120: OPM publishes AI competency frameworks
+- Day 180: FAR Council proposes procurement rule amendments
+- FY2027 Q1: First Federal AI Maturity Report published
+
+VI. RESOURCE CONSIDERATIONS
+
+OMB recognizes that implementing these requirements will require additional resources. 
+Agencies should identify funding within existing appropriations where possible. OMB will 
+work with agencies during the FY2028 budget formulation process to address resource gaps 
+that cannot be absorbed within current funding levels.
+
+Estimated government-wide implementation costs are approximately $340 million over three 
+years, primarily driven by workforce development, AI impact assessments, and technology 
+infrastructure upgrades.
+
+VII. EFFECTIVE DATE
+
+This memorandum is effective upon issuance. Questions regarding implementation should be 
+directed to the Office of the Federal Chief Information Officer at ofcio@omb.eop.gov.
